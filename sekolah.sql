@@ -50,3 +50,6 @@ GROUP BY siswa.nama;
 UPDATE siswa
 SET jurusan = 'Bahasa'
 WHERE nama = 'Budi';
+
+DELETE FROM nilai
+WHERE siswa_id = 2 AND mata_pelajaran = 'Matematika';
