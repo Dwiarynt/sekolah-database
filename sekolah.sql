@@ -34,3 +34,15 @@ INSERT INTO nilai (siswa_id, mata_pelajaran, nilai) VALUES
 (4, 'Bahasa Inggris', 95),
 (5, 'Matematika', 85),
 (5, 'Bahasa Inggris', 89);
+
+
+SELECT * FROM siswa;
+
+SELECT nama 
+FROM siswa 
+WHERE jurusan = 'IPA';
+
+SELECT siswa.nama, AVG(nilai.nilai) AS rata_nilai
+FROM siswa
+JOIN nilai ON siswa.id = nilai.siswa_id
+GROUP BY siswa.nama;
